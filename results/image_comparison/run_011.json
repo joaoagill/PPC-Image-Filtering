@@ -1,0 +1,64 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "image_filters.SobelBenchmark.parallel",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-Xms4g",
+            "-Xmx4g",
+            "-XX:+UseG1GC"
+        ],
+        "jdkVersion" : "17.0.20.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "17.0.20.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "imageContent" : "alternative",
+            "imageSize" : "2048",
+            "nThreads" : "6",
+            "strategy" : "BLOCK"
+        },
+        "primaryMetric" : {
+            "score" : 154.91076857142858,
+            "scoreError" : 8.3869896066354,
+            "scoreConfidence" : [
+                146.52377896479317,
+                163.297758178064
+            ],
+            "scorePercentiles" : {
+                "0.0" : 153.00297142857144,
+                "50.0" : 154.27314285714286,
+                "90.0" : 158.52825714285714,
+                "95.0" : 158.52825714285714,
+                "99.0" : 158.52825714285714,
+                "99.9" : 158.52825714285714,
+                "99.99" : 158.52825714285714,
+                "99.999" : 158.52825714285714,
+                "99.9999" : 158.52825714285714,
+                "100.0" : 158.52825714285714
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    158.52825714285714,
+                    153.00297142857144,
+                    155.17125714285714,
+                    154.27314285714286,
+                    153.5782142857143
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+

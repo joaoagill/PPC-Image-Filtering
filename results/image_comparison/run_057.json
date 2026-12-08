@@ -1,0 +1,64 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "image_filters.GaussianBenchmark.parallel",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-Xms4g",
+            "-Xmx4g",
+            "-XX:+UseG1GC"
+        ],
+        "jdkVersion" : "17.0.20.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "17.0.20.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "imageContent" : "original",
+            "imageSize" : "2048",
+            "nThreads" : "6",
+            "strategy" : "BLOCK"
+        },
+        "primaryMetric" : {
+            "score" : 176.1725833333333,
+            "scoreError" : 5.2553729651086485,
+            "scoreConfidence" : [
+                170.91721036822466,
+                181.42795629844196
+            ],
+            "scorePercentiles" : {
+                "0.0" : 174.16705016666666,
+                "50.0" : 176.90861666666666,
+                "90.0" : 177.29703333333333,
+                "95.0" : 177.29703333333333,
+                "99.0" : 177.29703333333333,
+                "99.9" : 177.29703333333333,
+                "99.99" : 177.29703333333333,
+                "99.999" : 177.29703333333333,
+                "99.9999" : 177.29703333333333,
+                "100.0" : 177.29703333333333
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    177.29703333333333,
+                    174.16705016666666,
+                    176.90861666666666,
+                    175.34734983333334,
+                    177.14286666666666
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+

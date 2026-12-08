@@ -1,0 +1,63 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "image_filters.GaussianBenchmark.parallel",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-Xms4g",
+            "-Xmx4g",
+            "-XX:+UseG1GC"
+        ],
+        "jdkVersion" : "17.0.20.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "17.0.20.1+1",
+        "warmupIterations" : 5,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "imageSize" : "4096",
+            "nThreads" : "2",
+            "strategy" : "CYCLIC"
+        },
+        "primaryMetric" : {
+            "score" : 1405.51158,
+            "scoreError" : 298.0635819137493,
+            "scoreConfidence" : [
+                1107.4479980862507,
+                1703.5751619137495
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1320.1741,
+                "50.0" : 1406.2579,
+                "90.0" : 1527.2217,
+                "95.0" : 1527.2217,
+                "99.0" : 1527.2217,
+                "99.9" : 1527.2217,
+                "99.99" : 1527.2217,
+                "99.999" : 1527.2217,
+                "99.9999" : 1527.2217,
+                "100.0" : 1527.2217
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1406.2579,
+                    1411.258,
+                    1527.2217,
+                    1362.6462,
+                    1320.1741
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+

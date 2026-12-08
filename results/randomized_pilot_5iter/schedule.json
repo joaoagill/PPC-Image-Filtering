@@ -1,0 +1,101 @@
+{
+  "jar_sha256": "fa9b6669cf0831993d7907d2c1b54953bad62ae400ca361bb4ef35d716faa629",
+  "java_version": "openjdk version \"17.0.20.1\" 2026-08-18\nOpenJDK Runtime Environment Temurin-17.0.20.1+1 (build 17.0.20.1+1)\nOpenJDK 64-Bit Server VM Temurin-17.0.20.1+1 (build 17.0.20.1+1, mixed mode, sharing)\n",
+  "seed": 42,
+  "warmup": 1,
+  "measurements": 2,
+  "duration": "1s",
+  "jvm_args": "-Xms4g -Xmx4g -XX:+UseG1GC",
+  "schedule": [
+    {
+      "benchmark": "image_filters.GaussianBenchmark.parallel",
+      "params": {
+        "imageSize": "1024",
+        "nThreads": "4",
+        "strategy": "BLOCK"
+      },
+      "round": 1,
+      "execution_order": 1
+    },
+    {
+      "benchmark": "image_filters.GrayscaleBenchmark.parallel",
+      "params": {
+        "imageSize": "1024",
+        "nThreads": "4",
+        "strategy": "CYCLIC"
+      },
+      "round": 1,
+      "execution_order": 2
+    },
+    {
+      "benchmark": "image_filters.SobelBenchmark.parallel",
+      "params": {
+        "imageSize": "1024",
+        "nThreads": "4",
+        "strategy": "BLOCK"
+      },
+      "round": 1,
+      "execution_order": 3
+    },
+    {
+      "benchmark": "image_filters.GaussianBenchmark.parallel",
+      "params": {
+        "imageSize": "1024",
+        "nThreads": "4",
+        "strategy": "CYCLIC"
+      },
+      "round": 1,
+      "execution_order": 4
+    },
+    {
+      "benchmark": "image_filters.SobelBenchmark.parallel",
+      "params": {
+        "imageSize": "1024",
+        "nThreads": "4",
+        "strategy": "CYCLIC"
+      },
+      "round": 1,
+      "execution_order": 5
+    },
+    {
+      "benchmark": "image_filters.SobelBenchmark.sequential",
+      "params": {
+        "imageSize": "1024",
+        "nThreads": "1",
+        "strategy": "BLOCK"
+      },
+      "round": 1,
+      "execution_order": 6
+    },
+    {
+      "benchmark": "image_filters.GrayscaleBenchmark.parallel",
+      "params": {
+        "imageSize": "1024",
+        "nThreads": "4",
+        "strategy": "BLOCK"
+      },
+      "round": 1,
+      "execution_order": 7
+    },
+    {
+      "benchmark": "image_filters.GaussianBenchmark.sequential",
+      "params": {
+        "imageSize": "1024",
+        "nThreads": "1",
+        "strategy": "BLOCK"
+      },
+      "round": 1,
+      "execution_order": 8
+    },
+    {
+      "benchmark": "image_filters.GrayscaleBenchmark.sequential",
+      "params": {
+        "imageSize": "1024",
+        "nThreads": "1",
+        "strategy": "BLOCK"
+      },
+      "round": 1,
+      "execution_order": 9
+    }
+  ]
+}

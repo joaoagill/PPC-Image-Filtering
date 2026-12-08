@@ -1,0 +1,51 @@
+# JMH version: 1.37
+# VM version: JDK 17.0.20.1, OpenJDK 64-Bit Server VM, 17.0.20.1+1
+# VM invoker: C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\bin\java.exe
+# VM options: -Xms4g -Xmx4g -XX:+UseG1GC
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: image_filters.SobelBenchmark.parallel
+# Parameters: (imageSize = 2048, nThreads = 8, strategy = CYCLIC)
+
+# Run progress: 0.00% complete, ETA 00:00:10
+# Fork: 1 of 1
+# Warmup Iteration   1: 193.064 ms/op
+# Warmup Iteration   2: 153.882 ms/op
+# Warmup Iteration   3: 152.004 ms/op
+# Warmup Iteration   4: 159.537 ms/op
+# Warmup Iteration   5: 151.298 ms/op
+Iteration   1: 148.950 ms/op
+Iteration   2: 148.055 ms/op
+Iteration   3: 148.626 ms/op
+Iteration   4: 149.487 ms/op
+Iteration   5: 150.592 ms/op
+
+
+Result "image_filters.SobelBenchmark.parallel":
+  149.142 ±(99.9%) 3.707 ms/op [Average]
+  (min, avg, max) = (148.055, 149.142, 150.592), stdev = 0.963
+  CI (99.9%): [145.435, 152.848] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:00:11
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                (imageSize)  (nThreads)  (strategy)  Mode  Cnt    Score   Error  Units
+SobelBenchmark.parallel         2048           8      CYCLIC  avgt    5  149.142 ± 3.707  ms/op
+
+Benchmark result is saved to C:\Users\joaoa\OneDrive\Documentos\PPC\image-filters-benchmarks\results\randomized_5iter\run_0090.partial.json

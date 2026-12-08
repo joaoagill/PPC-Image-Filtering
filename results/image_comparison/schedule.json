@@ -1,0 +1,362 @@
+[
+  {
+    "execution_order": 1,
+    "round": 1,
+    "filter": "Grayscale",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 2,
+    "round": 1,
+    "filter": "Gaussian",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 3,
+    "round": 1,
+    "filter": "Grayscale",
+    "image": "original"
+  },
+  {
+    "execution_order": 4,
+    "round": 1,
+    "filter": "Sobel",
+    "image": "original"
+  },
+  {
+    "execution_order": 5,
+    "round": 1,
+    "filter": "Gaussian",
+    "image": "original"
+  },
+  {
+    "execution_order": 6,
+    "round": 1,
+    "filter": "Sobel",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 7,
+    "round": 2,
+    "filter": "Grayscale",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 8,
+    "round": 2,
+    "filter": "Gaussian",
+    "image": "original"
+  },
+  {
+    "execution_order": 9,
+    "round": 2,
+    "filter": "Grayscale",
+    "image": "original"
+  },
+  {
+    "execution_order": 10,
+    "round": 2,
+    "filter": "Sobel",
+    "image": "original"
+  },
+  {
+    "execution_order": 11,
+    "round": 2,
+    "filter": "Sobel",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 12,
+    "round": 2,
+    "filter": "Gaussian",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 13,
+    "round": 3,
+    "filter": "Grayscale",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 14,
+    "round": 3,
+    "filter": "Gaussian",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 15,
+    "round": 3,
+    "filter": "Grayscale",
+    "image": "original"
+  },
+  {
+    "execution_order": 16,
+    "round": 3,
+    "filter": "Gaussian",
+    "image": "original"
+  },
+  {
+    "execution_order": 17,
+    "round": 3,
+    "filter": "Sobel",
+    "image": "original"
+  },
+  {
+    "execution_order": 18,
+    "round": 3,
+    "filter": "Sobel",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 19,
+    "round": 4,
+    "filter": "Gaussian",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 20,
+    "round": 4,
+    "filter": "Grayscale",
+    "image": "original"
+  },
+  {
+    "execution_order": 21,
+    "round": 4,
+    "filter": "Grayscale",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 22,
+    "round": 4,
+    "filter": "Sobel",
+    "image": "original"
+  },
+  {
+    "execution_order": 23,
+    "round": 4,
+    "filter": "Sobel",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 24,
+    "round": 4,
+    "filter": "Gaussian",
+    "image": "original"
+  },
+  {
+    "execution_order": 25,
+    "round": 5,
+    "filter": "Gaussian",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 26,
+    "round": 5,
+    "filter": "Grayscale",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 27,
+    "round": 5,
+    "filter": "Grayscale",
+    "image": "original"
+  },
+  {
+    "execution_order": 28,
+    "round": 5,
+    "filter": "Gaussian",
+    "image": "original"
+  },
+  {
+    "execution_order": 29,
+    "round": 5,
+    "filter": "Sobel",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 30,
+    "round": 5,
+    "filter": "Sobel",
+    "image": "original"
+  },
+  {
+    "execution_order": 31,
+    "round": 6,
+    "filter": "Grayscale",
+    "image": "original"
+  },
+  {
+    "execution_order": 32,
+    "round": 6,
+    "filter": "Gaussian",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 33,
+    "round": 6,
+    "filter": "Gaussian",
+    "image": "original"
+  },
+  {
+    "execution_order": 34,
+    "round": 6,
+    "filter": "Grayscale",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 35,
+    "round": 6,
+    "filter": "Sobel",
+    "image": "original"
+  },
+  {
+    "execution_order": 36,
+    "round": 6,
+    "filter": "Sobel",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 37,
+    "round": 7,
+    "filter": "Sobel",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 38,
+    "round": 7,
+    "filter": "Gaussian",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 39,
+    "round": 7,
+    "filter": "Grayscale",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 40,
+    "round": 7,
+    "filter": "Gaussian",
+    "image": "original"
+  },
+  {
+    "execution_order": 41,
+    "round": 7,
+    "filter": "Grayscale",
+    "image": "original"
+  },
+  {
+    "execution_order": 42,
+    "round": 7,
+    "filter": "Sobel",
+    "image": "original"
+  },
+  {
+    "execution_order": 43,
+    "round": 8,
+    "filter": "Sobel",
+    "image": "original"
+  },
+  {
+    "execution_order": 44,
+    "round": 8,
+    "filter": "Grayscale",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 45,
+    "round": 8,
+    "filter": "Gaussian",
+    "image": "original"
+  },
+  {
+    "execution_order": 46,
+    "round": 8,
+    "filter": "Gaussian",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 47,
+    "round": 8,
+    "filter": "Sobel",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 48,
+    "round": 8,
+    "filter": "Grayscale",
+    "image": "original"
+  },
+  {
+    "execution_order": 49,
+    "round": 9,
+    "filter": "Grayscale",
+    "image": "original"
+  },
+  {
+    "execution_order": 50,
+    "round": 9,
+    "filter": "Gaussian",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 51,
+    "round": 9,
+    "filter": "Sobel",
+    "image": "original"
+  },
+  {
+    "execution_order": 52,
+    "round": 9,
+    "filter": "Grayscale",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 53,
+    "round": 9,
+    "filter": "Sobel",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 54,
+    "round": 9,
+    "filter": "Gaussian",
+    "image": "original"
+  },
+  {
+    "execution_order": 55,
+    "round": 10,
+    "filter": "Grayscale",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 56,
+    "round": 10,
+    "filter": "Gaussian",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 57,
+    "round": 10,
+    "filter": "Gaussian",
+    "image": "original"
+  },
+  {
+    "execution_order": 58,
+    "round": 10,
+    "filter": "Sobel",
+    "image": "alternative"
+  },
+  {
+    "execution_order": 59,
+    "round": 10,
+    "filter": "Sobel",
+    "image": "original"
+  },
+  {
+    "execution_order": 60,
+    "round": 10,
+    "filter": "Grayscale",
+    "image": "original"
+  }
+]
